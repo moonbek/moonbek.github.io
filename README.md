@@ -75,12 +75,13 @@ A comprehensive QA portfolio project following a real-world Agile/Scrum workflow
 
 ---
 
-### 🔹 SauceDemo Automation (UI + API Hybrid)
+### 🔹 SauceDemo Automation
 
-* Selenium and Python
-* API integration
+* Playwright and TypeScript
+* UI Automation
 * End-to-End Testing
-* User checkout flow validation
+* User Checkout Flow Validation
+* [View GitHub Repository](https://github.com/moonbek/saucedemo-playwright-ts)
 
 ---
 
